@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="420" viewBox="0 0 1500 420" role="img" aria-labelledby="title desc">
+  <title id="title">Jayson Franck Kenmogne — Security-focused software engineer</title>
+  <desc id="desc">Dark technical banner with cyan network lines, a shield mark and the themes cybersecurity, software engineering and secure systems.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080f1d"/>
+      <stop offset="0.55" stop-color="#101b31"/>
+      <stop offset="1" stop-color="#17283b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#0e7490"/>
+    </linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44" fill="none" stroke="#8ba4bf" stroke-opacity=".08" stroke-width="1"/>
+    </pattern>
+    <filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1500" height="420" rx="26" fill="url(#bg)"/>
+  <rect width="1500" height="420" rx="26" fill="url(#grid)"/>
+  <g stroke="#22d3ee" stroke-opacity=".22" stroke-width="2" fill="none">
+    <path d="M870 0L870 82L1000 160L1160 160L1275 75L1500 75"/>
+    <path d="M920 420L920 320L1040 250L1210 250L1320 340L1500 340"/>
+    <path d="M1140 0L1140 65L1260 145L1400 145L1500 195"/>
+    <path d="M760 240L900 240L990 330L1120 330"/>
+  </g>
+  <g fill="#22d3ee" filter="url(#glow)">
+    <circle cx="870" cy="82" r="4"/><circle cx="1000" cy="160" r="4"/><circle cx="1160" cy="160" r="4"/>
+    <circle cx="1275" cy="75" r="4"/><circle cx="1040" cy="250" r="4"/><circle cx="1210" cy="250" r="4"/>
+    <circle cx="1320" cy="340" r="4"/><circle cx="1260" cy="145" r="4"/><circle cx="1400" cy="145" r="4"/>
+  </g>
+  <g transform="translate(1120 105)">
+    <path d="M112 0L205 34V108C205 171 166 222 112 247C58 222 19 171 19 108V34Z" fill="#0d2237" stroke="url(#accent)" stroke-width="4"/>
+    <path d="M112 42L158 59V108C158 144 139 174 112 191C85 174 66 144 66 108V59Z" fill="none" stroke="#22d3ee" stroke-width="3" opacity=".8"/>
+    <path d="M87 112L105 130L141 91" fill="none" stroke="#d7faff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif">
+    <text x="100" y="145" fill="#9fb3c8" font-size="22" letter-spacing="5">JAYSON FRANCK KENMOGNE</text>
+    <text x="96" y="222" fill="#f4f8fc" font-size="56" font-weight="700">Security-focused</text>
+    <text x="96" y="286" fill="#f4f8fc" font-size="56" font-weight="700">Software Engineer</text>
+    <rect x="100" y="322" width="62" height="4" rx="2" fill="#22d3ee"/>
+    <text x="180" y="333" fill="#b7c8d9" font-size="20" letter-spacing="2">CYBERSECURITY  ·  SECURE SYSTEMS  ·  SOFTWARE ENGINEERING</text>
+  </g>
+</svg>
